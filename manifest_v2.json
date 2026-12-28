@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "com.creator.naiwa_run",
+    "restype": "quick_app",
+    "name": "奶娃快跑",
+    "description": "一款跑酷游戏，仅在小米9Pro和10Pro上能玩，内容简单有趣，有规则讲解",
+    "preview": [
+      "media/01-home.png",
+      "media/02-playing.png",
+      "media/03-slide.png"
+    ],
+    "icon": "media/icon_v2_ring_512.webp",
+    "cover": "media/76b445319b02d38df522bfbd939d57ce.png",
+    "author": [
+      {
+        "name": "niujunhao",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/naiwa-run-band9pro-10pro-v1.0.0-debug.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/naiwa-run-band9pro-10pro-v1.0.0-debug.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
